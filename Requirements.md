@@ -15,7 +15,7 @@ CRA (Create-React-App) 장점 : <em>Configuration</em>을 하지 않아도 된�
 
 * React 코드를 브라우저가 이해할 수 있는 코드인 Javascript로 변경
 * 최근 자바스크립트 버전(ECMAscript 6)을 브라우저가 이해할 수 있도록 변경
-* React 코드를 Javascript로 바꿔주는 툴이 필요하다. = 트랜스파일러 (Transfiler) = webpack
+* React 코드를 Javascript로 바꿔주는 툴이 필요하다. = 트랜스파일러 (Transpiler) = webpack
 * React를 사용하려면 webpack과 같은 모듈번들러 (Module Bundler)가 필요
 * 페이스북이 제공하는 '**create-react-app**'을 통해 해결<br/>
 [webpack 참고1](https://webpack.github.io/)<br/>
